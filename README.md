@@ -1,6 +1,6 @@
 # resy-notify
 
-Curated top-100 restaurant lists for the five biggest US cities (New York, Los Angeles, Chicago, Houston, Phoenix), plus an agent skill that sets **Resy "Notify"** alerts on a user's own Resy account for top restaurants that are fully booked, and points out the ones with open tables.
+Curated top-100 restaurant lists for the five biggest US cities (New York, Los Angeles, Chicago, Houston, Phoenix), plus the Table Hunter agent skill that sets **Resy "Notify"** alerts on a user's own Resy account for top restaurants that are fully booked, and points out the ones with open tables.
 
 Any AI assistant that can drive a browser can use the skill.
 
