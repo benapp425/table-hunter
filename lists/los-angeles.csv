@@ -1,0 +1,101 @@
+rank,name,neighborhood,cuisine,tags,price,vibe,on_resy,resy_url,booking_platform_if_not_resy,source_notes
+1,Kato,Downtown (ROW DTLA),Taiwanese,tasting-menu;michelin-2,$$$$,special-occasion,unknown,,,LA Times 101 Best 2025 #2; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+2,Providence,Hollywood,Seafood,tasting-menu;michelin,$$$$,special-occasion;classic,unknown,,,LA Times 101 Best 2025 #6; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+3,Hayato,Downtown (ROW DTLA),Japanese,kaiseki;tasting-menu;michelin-2,$$$$,special-occasion,unknown,,Tock (unverified),LA Times 101 Best 2025 #5; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+4,Dunsmoor,Glassell Park,American,southern;hearth,$$$,buzzy;date-night,unknown,,,LA Times 101 Best 2025 #4 | no Resy venue page found by slug check or search; platform unconfirmed
+5,Baroo,Arts District,Korean,fermentation;tasting-menu,$$$$,special-occasion;buzzy,unknown,,,"LA Times 101 Best 2025 #3 | no Resy venue page found by slug check or search; platform unconfirmed; search shows an older Resy link (https://resy.com/cities/los-angeles-ca/venues/baroo) that now returns 404, so it may have left Resy"
+6,Morihiro,Chinatown,Japanese,sushi;omakase;michelin-1,$$$$,special-occasion,yes,https://resy.com/cities/los-angeles-ca/venues/morihiro,,LA Times 101 Best 2025 #7; Michelin Guide | Resy venue page verified Dec 13 2026 (title: Morihiro)
+7,Antico Nuovo,Larchmont,Italian,pasta;wood-fired,$$$$,date-night,unknown,,,LA Times 101 Best 2025 #8 | no Resy venue page found by slug check or search; platform unconfirmed
+8,Restaurant Ki,Little Tokyo,Japanese,korean;tasting-menu;michelin-1,$$$$,special-occasion,unknown,,,LA Times 101 Best 2025 #9; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+9,Anajak Thai,Sherman Oaks,Thai,natural-wine,$$$,buzzy;wine,unknown,,,LA Times 101 Best 2025 #10 | no Resy venue page found by slug check or search; platform unconfirmed
+10,n/naka,Palms,Japanese,kaiseki;tasting-menu;michelin,$$$$,special-occasion,no,,Tock https://www.exploretock.com/n-naka,LA Times 101 Best 2025 #11; Michelin Guide | no Resy venue page found; other platform link found via search
+11,Seline,Santa Monica,New American,tasting-menu;michelin-1,$$$$,special-occasion,unknown,,,LA Times 101 Best 2025 #13; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+12,Bavel,Arts District,Middle Eastern,israeli;wood-fired,$$$,scene;group-friendly,unknown,,,LA Times 101 Best 2025 #16 | no Resy venue page found by slug check or search; platform unconfirmed
+13,Funke,Beverly Hills,Italian,pasta;rooftop,$$$$,scene;date-night,yes,https://resy.com/cities/los-angeles-ca/venues/funke-la,,LA Times 101 Best 2025 #19 | Resy venue page verified Dec 13 2026 (title: Funke)
+14,Camélia,Boyle Heights,French,japanese;bistro,$$$,buzzy;date-night,unknown,,,LA Times 101 Best 2025 #20 | no Resy venue page found by slug check or search; platform unconfirmed
+15,Damian,Arts District,Mexican,seafood,$$$,scene;date-night,yes,https://resy.com/cities/los-angeles-ca/venues/damian,,LA Times 101 Best 2025 #21 | Resy venue page verified Dec 13 2026 (title: Damian)
+16,République,Hancock Park,French,bakery;brunch,$$$,classic;group-friendly,no,,OpenTable https://www.opentable.com/republique,LA Times 101 Best 2025 #22 | no Resy venue page found; other platform link found via search
+17,Mélisse,Santa Monica,French,tasting-menu;michelin-2,$$$$,special-occasion,no,,OpenTable https://www.opentable.com/melisse,LA Times 101 Best 2025 #23; Michelin Guide | no Resy venue page found; other platform link found via search
+18,Sushi Kaneyoshi,Little Tokyo,Japanese,sushi;omakase;michelin-1,$$$$,special-occasion,unknown,,Tock (unverified),LA Times 101 Best 2025 #24; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+19,Orsa & Winston,Downtown,Italian,japanese;tasting-menu;michelin-1,$$$$,special-occasion,unknown,,,LA Times 101 Best 2025 #25; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+20,Kismet,Los Feliz,Middle Eastern,mediterranean;michelin-bib,$$,neighborhood;group-friendly,yes,https://resy.com/cities/los-angeles-ca/venues/kismet,,LA Times 101 Best 2025 #27; Michelin Guide | Resy venue page verified Dec 13 2026 (title: Kismet)
+21,Saffy's,East Hollywood,Middle Eastern,grill;kebab,$$$,buzzy;group-friendly,unknown,,,LA Times 101 Best 2025 #28 | no Resy venue page found by slug check or search; platform unconfirmed
+22,Pasjoli,Santa Monica,French,bistro;pressed-duck,$$$$,special-occasion;date-night,unknown,,,LA Times 101 Best 2025 #34 | no Resy venue page found by slug check or search; platform unconfirmed
+23,Vespertine,Culver City,New American,tasting-menu;michelin-2,$$$$,special-occasion,unknown,,Tock (unverified),LA Times 101 Best 2025 #33; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+24,Chi Spacca,Hancock Park,Italian,steakhouse;meat,$$$$,date-night;classic,unknown,,,LA Times 101 Best 2025 #40 | no Resy venue page found by slug check or search; platform unconfirmed
+25,Osteria Mozza,Hancock Park,Italian,pasta;mozzarella-bar,$$$$,classic;date-night,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+26,Bestia,Arts District,Italian,pasta;charcuterie,$$$,scene;group-friendly,unknown,,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | no Resy venue page found by slug check or search; platform unconfirmed
+27,Rustic Canyon,Santa Monica,Californian,seasonal,$$$,date-night,yes,https://resy.com/cities/los-angeles-ca/venues/rustic-canyon,,LA Times 101 Best 2025 #48 | Resy venue page verified Dec 13 2026 (title: Rustic Canyon)
+28,Cosetta,Santa Monica,Italian,pasta,$$$,neighborhood,yes,https://resy.com/cities/santa-monica-ca/venues/cosetta,,LA Times 101 Best 2025 | Resy venue page verified Dec 13 2026 (title: Cosetta)
+29,Bar Etoile,East Hollywood,French,wine-bar,$$$,wine;date-night,yes,https://resy.com/cities/los-angeles-ca/venues/bar-etoile,,LA Times 101 Best 2025 | Resy venue page verified Dec 13 2026 (title: Bar Etoile)
+30,majordōmo,Chinatown,Korean,korean-american;group-plates,$$$,scene;group-friendly,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+31,Perilla LA,Chinatown,Korean,homestyle,$$,neighborhood,unknown,,,LA Times 101 Best 2025 #18 | no Resy venue page found by slug check or search; platform unconfirmed
+32,Baby Bistro,Chinatown,French,bistro;wine,$$$,buzzy;date-night,yes,https://resy.com/cities/los-angeles-ca/venues/baby-bistro,,LA Times 101 Best 2025 | Resy venue page verified Dec 13 2026 (title: baby bistro)
+33,Si! Mon,Venice,Panamanian,latin;seafood,$$$,scene;date-night,yes,https://resy.com/cities/los-angeles-ca/venues/si-mon,,LA Times 101 Best 2025 | Resy venue page verified Dec 13 2026 (title: Si! Mon)
+34,RVR,Venice,Seafood,mexican;raw-bar,$$$,buzzy,yes,https://resy.com/cities/los-angeles-ca/venues/rvr,,LA Times 101 Best 2025 #38 | Resy venue page verified Dec 13 2026 (title: RVR)
+35,Alta Adams,West Adams,Soul Food,southern,$$,neighborhood;group-friendly,yes,https://resy.com/cities/los-angeles-ca/venues/alta-adams,,LA Times 101 Best 2025 #44 | Resy venue page verified Dec 13 2026 (title: Alta Adams)
+36,Lorenzo California,Beverly Hills,Italian,pasta,$$$,date-night,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+37,Found Oyster,East Hollywood,Seafood,raw-bar;oysters,$$$,casual;buzzy,unknown,,,"LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed; search shows an older Resy link (https://resy.com/cities/los-angeles-ca/venues/found-oyster) that now returns 404, so it may have left Resy"
+38,Somerville,Windsor Hills,New American,seasonal,$$$,neighborhood;date-night,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+39,Petit Trois,Hollywood,French,bistro;omelette,$$$,classic,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+40,Tomat,Westchester,Californian,seasonal,$$$,neighborhood,yes,https://resy.com/cities/los-angeles-ca/venues/tomat,,LA Times 101 Best 2025 | Resy venue page verified Dec 13 2026 (title: Tomat)
+41,Perle,Downtown,French,bistro,$$$,date-night,yes,https://resy.com/cities/psd/perle,,LA Times 101 Best 2025 | Resy venue page verified Dec 13 2026 (title: Perle Restaurant)
+42,Budonoki,East Hollywood,Japanese,izakaya;yakitori,$$,buzzy,unknown,,,"LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed; search shows an older Resy link (https://resy.com/cities/los-angeles-ca/venues/budonoki) that now returns 404, so it may have left Resy"
+43,Tsubaki,Echo Park,Japanese,izakaya;sake;michelin-bib,$$,date-night;wine,unknown,,,"LA Times 101 Best 2025 #37 | no Resy venue page found by slug check or search; platform unconfirmed; search shows an older Resy link (https://resy.com/cities/los-angeles-ca/venues/tsubaki) that now returns 404, so it may have left Resy"
+44,Bar Amá,Downtown,Mexican,tex-mex,$$,group-friendly,no,,OpenTable https://www.opentable.com/r/bar-ama-los-angeles,LA Times 101 Best 2025 | no Resy venue page found; other platform link found via search
+45,Quarter Sheets,Echo Park,Pizza,pizza;cake;michelin-bib,$$,casual;buzzy,yes,https://resy.com/cities/los-angeles-ca/venues/quarter-sheets-pizza,,LA Times 101 Best 2025 #15 | Resy venue page verified Dec 13 2026 (title: Quarter Sheets)
+46,Mother Wolf,Hollywood,Italian,roman;pasta,$$$,scene;group-friendly,yes,https://resy.com/cities/los-angeles-ca/venues/mother-wolf,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | Resy venue page verified Dec 13 2026 (title: Mother Wolf LA)
+47,Horses,Hollywood,New American,bistro,$$$,scene;date-night,unknown,,,"editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | no Resy venue page found by slug check or search; platform unconfirmed; search shows an older Resy link (https://resy.com/cities/los-angeles-ca/venues/horses) that now returns 404, so it may have left Resy"
+48,Gjelina,Venice,Californian,pizza;small-plates,$$$,scene;group-friendly,no,,OpenTable https://www.opentable.com/gjelina,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | no Resy venue page found; other platform link found via search
+49,Felix Trattoria,Venice,Italian,pasta,$$$,date-night,yes,https://resy.com/cities/los-angeles-ca/venues/felix-trattoria,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | Resy venue page verified Dec 13 2026 (title: Felix Trattoria)
+50,Jon & Vinny's,Fairfax,Italian,italian-american;pizza,$$,casual;group-friendly,yes,https://resy.com/cities/los-angeles-ca/venues/jon-and-vinnys,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | Resy venue page verified Dec 13 2026 (title: Jon & Vinny's - Fairfax)
+51,Matū,Beverly Hills,Steakhouse,wagyu;steakhouse,$$$$,special-occasion,yes,https://resy.com/cities/los-angeles-ca/venues/matu-steakhouse,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | Resy venue page verified Dec 13 2026 (title: Matū)
+52,Musso & Frank Grill,Hollywood,American,chophouse,$$$,classic,no,,OpenTable https://www.opentable.com/musso-and-frank-grill,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | no Resy venue page found; other platform link found via search
+53,Dan Tana's,West Hollywood,Italian,italian-american,$$$,classic;scene,unknown,,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | no Resy venue page found by slug check or search; platform unconfirmed
+54,Spago,Beverly Hills,Californian,fine-dining,$$$$,classic;special-occasion,yes,https://resy.com/cities/los-angeles-ca/venues/spago,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | Resy venue page verified Dec 13 2026 (title: Spago)
+55,Ospi,Venice,Italian,pasta,$$$,neighborhood,unknown,,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | no Resy venue page found by slug check or search; platform unconfirmed
+56,Little Fish,Echo Park,Seafood,sandwiches,$$,casual,yes,https://resy.com/cities/los-angeles-ca/venues/little-fish-melrose-hill,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | Resy venue page verified Dec 13 2026 (title: Little Fish - Melrose Hill)
+57,Night + Market Song,Silver Lake,Thai,natural-wine,$$,casual;buzzy,yes,https://resy.com/cities/los-angeles-ca/venues/night-and-market-song-silverlake,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | Resy venue page verified Dec 13 2026 (title: NIGHT+MARKET SONG (Silverlake))
+58,Pijja Palace,Silver Lake,Indian,pizza;sports-bar;pasta,$$,casual;buzzy,unknown,,,"editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | no Resy venue page found by slug check or search; platform unconfirmed; search shows an older Resy link (https://resy.com/cities/la/pijja-palace) that now returns 404, so it may have left Resy"
+59,Jitlada,Thai Town,Thai,southern-thai,$$,casual;classic,yes,https://resy.com/cities/los-angeles-ca/venues/jitlada,,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | Resy venue page verified Dec 13 2026 (title: Jitlada)
+60,Sushi Inaba,Torrance,Japanese,sushi;omakase;michelin-1,$$$$,special-occasion,unknown,,,LA Times 101 Best 2025 #30; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+61,Knife Pleat,Costa Mesa,French,tasting-menu;michelin,$$$$,special-occasion,unknown,,,LA Times 101 Best 2025 #35; Michelin Guide | no Resy venue page found by slug check or search; platform unconfirmed
+62,Vin Folk,Hermosa Beach,New American,wine-bar;michelin-bib,$$,wine;neighborhood,yes,https://resy.com/cities/hermosa-beach-ca/venues/vin-folk,,LA Times 101 Best 2025 #31 | Resy venue page verified Dec 13 2026 (title: Vin Folk)
+63,Barsha,Hermosa Beach,Middle Eastern,mediterranean,$$,neighborhood,yes,https://resy.com/cities/los-angeles-ca/venues/barsha,,LA Times 101 Best 2025 | Resy venue page verified Dec 13 2026 (title: Barsha)
+64,Ammatolí,Long Beach,Middle Eastern,levantine,$$,neighborhood,unknown,,,LA Times 101 Best 2025 #43 | no Resy venue page found by slug check or search; platform unconfirmed
+65,ALTO Fire to Table,Studio City,Californian,wood-fired,$$$$,date-night,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+66,Henry's Cuisine,Alhambra,Chinese,taiwanese,$$$,group-friendly,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+67,Hakata Izakaya Hero,Westwood,Japanese,izakaya,$$,casual,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+68,Soowon Galbi,Koreatown,Korean,korean-bbq,$$,group-friendly,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+69,Borit Gogae,Koreatown,Korean,homestyle,$$,casual,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+70,Pizzeria Bianco,Downtown,Pizza,pizza,$$,casual,unknown,,,LA Times 101 Best 2025 | no Resy venue page found by slug check or search; platform unconfirmed
+71,Pizzeria Sei,Pico-Robertson,Pizza,pizza;neapolitan,$$,casual,unknown,,,LA Times 101 Best 2025 #36 | no Resy venue page found by slug check or search; platform unconfirmed
+72,Destroyer,Culver City,Californian,breakfast;lunch-only,$$,casual,unknown,,walk-in (daytime only),LA Times 101 Best 2025 #14 | not checked (walk-in/counter per sources)
+73,Mercado La Paloma,South Central,Mexican,food-hall,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 #1 | not checked (walk-in/counter per sources)
+74,Azizam,Silver Lake,Iranian,persian,$,casual,unknown,,walk-in,LA Times 101 Best 2025 #12 | not checked (walk-in/counter per sources)
+75,Barbacoa Ramirez,San Fernando Valley,Mexican,tacos;barbacoa,$,casual,unknown,,walk-in,LA Times 101 Best 2025 #17 | not checked (walk-in/counter per sources)
+76,Two Hommés,Inglewood,Seafood,cajun,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 #29 | not checked (walk-in/counter per sources)
+77,Al Baraka,Anaheim,Middle Eastern,yemeni,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 #32 | not checked (walk-in/counter per sources)
+78,Sonoratown,Mid-Wilshire,Mexican,tacos;sonoran,$,casual,unknown,,walk-in,LA Times 101 Best 2025 #26 | not checked (walk-in/counter per sources)
+79,Moo's Craft Barbecue,Lincoln Heights,Barbecue,bbq;michelin-bib,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 #41 | not checked (walk-in/counter per sources)
+80,Fat & Flour,Downtown,Bakery,pie;sandwiches,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 #42 | not checked (walk-in/counter per sources)
+81,Mae Malai Thai House of Noodles,Thai Town,Thai,noodles;michelin-bib,$,casual,unknown,,walk-in,LA Times 101 Best 2025 #45 | not checked (walk-in/counter per sources)
+82,Mini Kabob,Glendale,Armenian,kebab,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 #46 | not checked (walk-in/counter per sources)
+83,Yang's Kitchen,Alhambra,Chinese,taiwanese;brunch,$$,casual,unknown,,,LA Times 101 Best 2025 #47 | no Resy venue page found by slug check or search; platform unconfirmed
+84,Cafe 2001,Arts District,Chinese,hong-kong-cafe,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 #49 | not checked (walk-in/counter per sources)
+85,Evil Cooks,El Sereno,Mexican,tacos,$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+86,Bridgetown Roti,East Hollywood,Caribbean,roti,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+87,Dulan's on Crenshaw,Hyde Park,Soul Food,southern,$$,casual;classic,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+88,Kuya Lord,East Hollywood,Filipino,lechon,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+89,Dolan's Uyghur Cuisine,Alhambra,Uyghur,noodles,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+90,Delmy's Pupusas,Atwater Village,Salvadoran,pupusas,$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+91,Pine & Crane,Downtown,Taiwanese,noodles,$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+92,Lalibela,Little Ethiopia,Ethiopian,,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+93,Sincerely Syria,Hollywood,Syrian,bakery,$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+94,Surawon Tofu House,Koreatown,Korean,tofu,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+95,Biriyani Kabob House,Koreatown,Bangladeshi,biryani,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+96,Kang Kang Food Court,Alhambra,Chinese,shanghainese;dumplings,$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+97,Tacos Los Cholos,Central LA,Mexican,tacos,$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+98,M Joy,San Gabriel,Chinese,yunnan;noodles,$$,casual,unknown,,walk-in,LA Times 101 Best 2025 | not checked (walk-in/counter per sources)
+99,Holbox,Exposition Park,Mexican,seafood;yucatecan,$$,casual,unknown,,walk-in,editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | not checked (walk-in/counter per sources)
+100,Langer's Delicatessen,Westlake,Deli,pastrami;lunch-only,$$,classic;casual,unknown,,walk-in (daytime only),editorial consensus (Eater/Infatuation/Resy hit lists; not re-fetched) | not checked (walk-in/counter per sources)
